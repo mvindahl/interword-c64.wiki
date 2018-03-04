@@ -1,4 +1,3 @@
-# Building from sources
 This recipe worked for me on my MacBook. YMMV on other systems and keyboard layouts.
 
 ## Creating an image disk
