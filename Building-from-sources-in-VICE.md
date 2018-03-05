@@ -20,7 +20,7 @@ This recipe worked for me on my MacBook. YMMV on other systems and keyboard layo
 
 ## Compiling code
 On my my MacBook, the top left "$" sign maps to the Turbo Assembler command key.
-* In Turbo Assembler, press "$", then "4". On the "boot file:" prompt, write "iw" and press enter.
+* In Turbo Assembler, press "$", then "L". On the "boot file:" prompt, write "iw" and press enter.
 * Once the source code has loaded, press "$", then "5" to save compiled file. Name this "iw.bin"
 * Repeat these steps for the remaining source files: "lib", "xl", and "men", using similar naming conventions.
 * Once done, press "$", then "1", to exit turbo assembler.
