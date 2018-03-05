@@ -41,4 +41,4 @@ One thing that seemed to work for me was Machine > Cartridge Freeze > Exit > Run
 There may be easier ways.
 
 ## Compiling to memory
-Within Turbo Assembler, you can compile to memory using "$", then F3. This will work for some of the sources but not for all of them (as they seem to overwrite Turbo Asm's storage area). I'll have to investigate this. It would be fun if we could change the source files and see what happens in the application.
+Within Turbo Assembler, you can compile to memory using "$", then "3". This will work for some of the sources but not for all of them (as they seem to overwrite Turbo Asm's storage area). I'll have to investigate this. It would be fun if I could actually develop on the source files. Obviously that's what I did back in the day.
